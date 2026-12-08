@@ -44,6 +44,10 @@ Running tests: In a terminal/command line in the top-level directory
 python -m pytest -v
 ```
 
+SQL insertion:
+```bash
+python -c "from database.database_operations import create_sql_database, insert_measurement_data; create_sql_database(); print(insert_measurement_data([{'timestamp':'2026-12-08 10:00','voltage':180.0,'current':4.6}]))"
+```
 ## Progress
 - [X] Complete 15 short Python practice exercises.
 - [X] Read data from a CSV file.
@@ -60,7 +64,7 @@ python -m pytest -v
 - [X] Add error handling
 - [X] Improve Documentation.
 - [ ] TKinter GUI
-- [ ] Database integration
+- [-] Database integration (IN PROG)
 
 ## Goals
 - Write basic functionality for initial practice of data analysis.
